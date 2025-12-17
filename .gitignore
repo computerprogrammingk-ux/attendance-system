@@ -1,0 +1,49 @@
+# ملفات النظام
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ملفات الإعدادات الحساسة
+config/database.php
+.env
+.env.local
+
+# ملفات السجلات
+logs/
+*.log
+
+# ملفات التخزين المؤقت
+cache/
+tmp/
+temp/
+
+# ملفات النسخ الاحتياطية
+*.bak
+*.backup
+*.old
+*.orig
+
+# ملفات Composer
+vendor/
+composer.lock
+
+# ملفات Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ملفات التثبيت
+install.php
+
+# ملفات IDE
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# ملفات النشر
+.ftpconfig
+.deployignore
